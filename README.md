@@ -34,7 +34,7 @@ Want to run these projects on your own machine? Copy and paste this workflow int
 
 # 1. Clone the master vault to your local machine
 ```bash
-git clone [https://github.com/YourUsername/NextGen-MechTech-Code-Hub.git](https://github.com/YourUsername/NextGen-MechTech-Code-Hub.git)
+git clone [https://github.com/YourUsername/NextGen-MechTech-Code-Hub.git](https://github.com/andreyas-dev/NextGen-MechTech-Code-Hub.git)
 ```
 # 2. Navigate into the repository directory
 ```bash
